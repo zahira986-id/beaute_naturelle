@@ -1,0 +1,74 @@
+name: beaute_naturelle
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  image_picker: ^0.8.7+4
+  http: ^0.13.6
+  google_fonts: ^4.0.3
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.9
+  shared_preferences: ^2.5.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/face_mask.jpg
+    - assets/images/normal.png
+    - assets/images/dry.png
+    - assets/images/combination.png
+    - assets/images/oily.png
+    - assets/images/back.jpg
+    - assets/images/miel.jpg
+    - assets/images/citron.jpg
+    - assets/images/Vector.svg
+    - assets/images/Vector-1.svg
+    - assets/images/allergy.png
+    - assets/images/head.webp
+    - assets/images/aloevera1.jpg
+    - assets/images/aloevera2.jpg
+    - assets/images/allergie.jpg
+    - assets/images/filles.jpg
+    - assets/images/cucumber.jpg
+    - assets/images/coffee.png
+    - assets/images/back.svg
+    - assets/images/profil.jpg
+    - assets/images/logo.png
+    - assets/images/icone-home.png
+    - assets/images/icone-recette.svg
+    - assets/images/icone-passport.png
+    - assets/images/icone-profil.png
+
+
+
+
+
+
+
+
+
+flutter_native_splash:
+  color: "#FFF9F2" # Fond crème
+  image: assets/images/logo.png
+  android_12:
+    image: assets/images/logo.png
+  android_11:
+    icon_background_color: "#FFF9F2"
+
